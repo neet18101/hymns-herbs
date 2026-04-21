@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-vite@latest /tmp/hymns-herbs-temp --template react)",
+      "Bash(cp -r \"E:/2026/Hymns&Herbs/C/Users/neet1/AppData/Local/Temp/hymns-herbs-temp/.\" \"E:/2026/Hymns&Herbs/\")",
+      "Bash(rm -rf \"E:/2026/Hymns&Herbs/C\")"
+    ]
+  }
+}
